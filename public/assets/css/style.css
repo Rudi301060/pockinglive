@@ -1,0 +1,282 @@
+/*
+|--------------------------------------------------------------------------
+| Grundlayout
+|--------------------------------------------------------------------------
+*/
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background: #f4efe6;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Header / Navigation
+|--------------------------------------------------------------------------
+*/
+
+header,
+.navbar {
+    background: #7b1e3a !important;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.navbar-brand:hover {
+    color: #f5e6ea !important;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Footer
+|--------------------------------------------------------------------------
+*/
+
+footer {
+    background: #1f2a44 !important;
+    color: #ffffff;
+    margin-top: auto;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Karten / Container
+|--------------------------------------------------------------------------
+*/
+
+.card {
+    background: #fffaf3;
+    border: 1px solid #e7dccb;
+    border-radius: 10px;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Tabellen
+|--------------------------------------------------------------------------
+*/
+
+.table {
+    background: #fffaf3;
+}
+
+.table-dark {
+    background: #8b7355 !important;
+    color: #ffffff;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background: #f5eee2;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Buttons Standard
+|--------------------------------------------------------------------------
+*/
+
+.btn {
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Grün = Anlegen / Bearbeiten
+|--------------------------------------------------------------------------
+*/
+
+.btn-primary {
+    background-color: #2e7d32;
+    border-color: #2e7d32;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #256428;
+    border-color: #256428;
+    color: #ffffff;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Dunkle Buttons
+|--------------------------------------------------------------------------
+*/
+
+.btn-dark {
+    background-color: #6f5a46;
+    border-color: #6f5a46;
+    color: #ffffff;
+}
+
+.btn-dark:hover {
+    background-color: #5a4838;
+    border-color: #5a4838;
+    color: #ffffff;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Gelb = Speichern
+|--------------------------------------------------------------------------
+*/
+
+.btn-warning,
+.btn-save {
+    background-color: #d4a017;
+    border-color: #d4a017;
+    color: #ffffff;
+}
+
+.btn-warning:hover,
+.btn-save:hover {
+    background-color: #b58914;
+    border-color: #b58914;
+    color: #ffffff;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Rot = Löschen
+|--------------------------------------------------------------------------
+*/
+
+.btn-danger {
+    background-color: #b71c1c;
+    border-color: #b71c1c;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #8f1616;
+    border-color: #8f1616;
+    color: #ffffff;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Meldungen
+|--------------------------------------------------------------------------
+*/
+
+.alert-success {
+    background: #dcefdc;
+    border-color: #b7d9b7;
+    color: #245724;
+}
+
+.alert-danger {
+    background: #f4d6d6;
+    border-color: #dfb1b1;
+    color: #7a1f1f;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Formulare
+|--------------------------------------------------------------------------
+*/
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #d8cfc2;
+}
+
+.form-control:focus {
+    border-color: #a67c52;
+    box-shadow: 0 0 0 0.2rem rgba(166, 124, 82, 0.25);
+}
+
+/*
+|--------------------------------------------------------------------------
+| Überschriften
+|--------------------------------------------------------------------------
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #4b3a2f;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Links
+|--------------------------------------------------------------------------
+*/
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Responsive Mobile
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 768px) {
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2,
+    h3,
+    h4 {
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .d-flex {
+        flex-direction: column;
+    }
+
+    .d-flex .btn {
+        width: 100%;
+    }
+}
