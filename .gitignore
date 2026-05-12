@@ -1,0 +1,19 @@
+# Composer-Abhängigkeiten (werden über 'composer install' neu geladen)
+/vendor/
+
+# Konfigurationsdateien mit sensiblen Daten (Passwörter, API-Keys)
+.env
+.env.local
+.env.*.local
+
+# IDE- und Editor-Einstellungen
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs und Cache-Dateien
+/var/
+/cache/
+/logs/
+*.log
